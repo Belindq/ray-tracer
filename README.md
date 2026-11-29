@@ -1,7 +1,11 @@
 # C++ Ray Tracer
 
 A CPU-based ray tracer built in C++ while working through *Ray Tracing in One Weekend*. This project explores ray intersections, camera sampling, and material-based light scattering.
+## Work in Progress
 
+Dielectric refraction, metal fuzziness, a positionable camera, depth of field, and gamma correction are on a seperate branch. Multithreaded rendering lives on the separate `multithreading` branch and is not part of `main`.
+
+Secondary intersections use a small positive lower bound (0.001) to avoid self-intersections.
 ## Progress
 
 ![Ray tracer progress render](image-1.png)
@@ -96,8 +100,4 @@ srcs/
 └── utils.h          # Shared constants, random numbers, and includes
 ```
 
-## Work in Progress
 
-Dielectric refraction, metal fuzziness, a positionable camera, depth of field, and gamma correction are on a seperate branch. Multithreaded rendering lives on the separate `multithreading` branch and is not part of `main`.
-
-Secondary intersections use a small positive lower bound (0.001) to avoid self-intersections.
