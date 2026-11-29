@@ -4,7 +4,7 @@ A CPU-based ray tracer built in C++ while working through *Ray Tracing in One We
 
 ## Progress
 
-![Ray tracer progress render](image.png)
+![Ray tracer progress render](![alt text](image-1.png))
 
 The renderer currently includes:
 
