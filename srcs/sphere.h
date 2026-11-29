@@ -2,10 +2,10 @@
 #define SPHERE_H
 #include "utils.h"
 #include "hittable.h"
+#include "material.h"
 class sphere: public hittable{
     public:
-        sphere(const point3& center, double radius) : center(center), radius(std::max(0.0,radius)){
-            // initialize mat here 
+        sphere(const point3& center, double radius, shared_ptr<material> mat) : center(center), radius(std::max(0.0,radius)), mat(mat){
         }
         bool hit(const ray& r, interval ray_t, hit_record& rec) const override {
         vec3 oc = center - r.origin();
