@@ -18,9 +18,7 @@ The renderer currently includes:
 - Recursive ray tracing limited by a maximum bounce depth.
 - A sky gradient and plain-text PPM image output.
 
-The default scene has a large ground sphere and three spheres in a row: a diffuse blue one in the middle and a metal one on each side. It renders at **400 × 225 pixels** with **50 samples per pixel**.
 
-> `image.png` may show an earlier render from before materials were added. Re-render to see the current scene.
 
 ## Build and Run
 
