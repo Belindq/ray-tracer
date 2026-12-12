@@ -128,4 +128,12 @@ inline vec3 reflect(const vec3& v, const vec3& n){
     return v- 2* dot(v,n)*n;
 }
 
+inline vec3 refract(const vec3 r, const vec3 n, double etai_ratio){
+    auto cos_theta = std::fmin(dot(-r,n),1.0);
+    vec3 perp=  etai_ratio *(r + cos_theta*n);
+    vec3 parallel = - std::sqrt(std::fabs( 1.0-perp.length_squared()))*n;
+    return parallel + perp;
+
+}
+
 #endif

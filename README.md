@@ -8,7 +8,7 @@ Dielectric refraction, metal fuzziness, a positionable camera, depth of field, a
 Secondary intersections use a small positive lower bound (0.001) to avoid self-intersections.
 ## Progress
 
-![Ray tracer progress render](image-1.png)
+![Ray tracer progress render](image.png)
 
 The renderer currently includes:
 
